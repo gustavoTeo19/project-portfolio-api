@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -X POST http://localhost:8080/external-api/members -H 'Content-Type: application/json' -d '{\"name\": \"João Silva\", \"role\": \"funcionário\"}')",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s -X POST http://localhost:8080/api/projects -u admin:admin123 -H 'Content-Type: application/json' -d '{ *)",
+      "Bash(curl -s -X POST http://localhost:8080/api/projects/3/members -u admin:admin123 -H 'Content-Type: application/json' -d '{\"memberIds\": [3]}')",
+      "Bash(curl -s -X PATCH http://localhost:8080/api/projects/3/status -u admin:admin123 -H 'Content-Type: application/json' -d '{\"status\": \"ANALISE_REALIZADA\"}')",
+      "Bash(curl -s -X PATCH http://localhost:8080/api/projects/3/status -u admin:admin123 -H 'Content-Type: application/json' -d '{\"status\": \"INICIADO\"}')",
+      "Bash(curl -s http://localhost:8080/api/portfolio/report -u admin:admin123)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
